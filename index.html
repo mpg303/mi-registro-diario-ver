@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Registro Diario</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>📒 Mi Registro Diario</h1>
+  <span id="syncPill" class="pill">Sincronizando…</span>
+</header>
+
+<div class="ro-banner">
+  <span>👁 Solo lectura</span>
+</div>
+
+<nav class="daynav">
+  <button id="btnPrevDay" class="btn btn-nav" type="button">‹</button>
+  <div class="daynav-center">
+    <div id="dayLabel" class="day-label">Hoy</div>
+    <input type="date" id="datePicker">
+  </div>
+  <button id="btnNextDay" class="btn btn-nav" type="button">›</button>
+  <button id="btnToday" class="btn" type="button">Hoy</button>
+</nav>
+
+<section id="daySummary" class="summary"></section>
+
+<div class="actions-row">
+  <button id="btnCopy" class="btn" type="button">📋 Copiar resumen del día</button>
+</div>
+
+<main id="ordersList" class="orders"></main>
+<p id="emptyMsg" class="empty hidden">No hay órdenes este día.</p>
+
+<footer class="foot">Vista de solo lectura — se actualiza automáticamente.</footer>
+
+<script src="sync.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
