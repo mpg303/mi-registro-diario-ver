@@ -79,7 +79,7 @@
   $('btnCopy').addEventListener('click', function () {
     var list = dayOrders();
     var d = parseDay(state.day);
-    var head = '📒 My Daily Dispatch — ' + d.toLocaleDateString('es-MX', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    var head = '📒 Mi Registro Diario — ' + d.toLocaleDateString('es-MX', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
     var lines = [head];
     var total = 0;
     list.forEach(function (o) {
